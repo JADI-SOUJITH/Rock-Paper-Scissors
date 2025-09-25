@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #cce0ff, #e0f7fa);
+    padding: 20px;
+}
+
+/* Header */
+h1 {
+    background: linear-gradient(90deg, #081b31, #1c3a5a);
+    color: white;
+    text-align: center;
+    width: 100%;
+    line-height: 5rem;
+    border-radius: 0.5rem;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+/* Choices Container */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Each Choice */
+.choice {
+    height: 20vw;
+    width: 20vw;
+    max-width: 250px;
+    max-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.choice:hover {
+    opacity: 0.85;
+    transform: scale(1.1);
+}
+
+/* Choice Images */
+.choice img {
+    height: 80%;
+    width: 80%;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Scoreboard */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.score {
+    background-color: #f0f0f0;
+    padding: 20px 40px;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    font-size: 2rem;
+    transition: transform 0.3s ease;
+}
+
+/* .score:hover {
+    transform: scale(1.05);
+} */
+
+/* Score Text */
+#user-score, #comp-score {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Message Container */
+.msg-container {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#msg {
+    font-size: 2rem;
+    background-color: black;
+    color: white;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: background-color 0.3s, transform 0.2s;
+    text-align: center;
+}
+
+/* Message Animation on Win/Lose */
+#msg.animate {
+    transform: scale(1.1);
+}
+
+/* Responsive for Small Screens */
+@media (max-width: 600px) {
+    .choice {
+        height: 30vw;
+        width: 30vw;
+    }
+
+    .score {
+        padding: 15px 25px;
+        font-size: 1.5rem;
+    }
+
+    #msg {
+        font-size: 1.5rem;
+        padding: 0.8rem 1.5rem;
+    }
+}
